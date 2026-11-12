@@ -104,7 +104,8 @@ Enable "Notify me at startup if a new version is available" in settings and ASA 
 **ASA / AI Export Converter** is a free add-on that reads the official export files from ChatGPT, Claude and Gemini, and saves the conversations you pick in bulk through ASA. The browser extension saves the conversation you have open; this add-on brings in your past conversations all at once.
 
 - Free. One download works with all three editions (ChatGPT / Claude / Gemini)
-- Requires the **paid edition** of ASA for that AI. It does not work with the Free Edition
+- Requires the **paid edition** of ASA for that AI, **version 1.0.5.15 or later**. It does not work with the Free Edition
+- With ASA 1.0.5.14 or earlier it shows `not_purchased` and does not start. Update ASA first — download the new ZIP from the store where you bought it (updating is free)
 - Save folder, output formats, tags and file naming follow your ASA settings
 - Conversations you already saved are marked "imported", and a rough size estimate is shown before saving
 - Exports are not always complete. In particular, ChatGPT exports do not include AI-generated images, and Gemini exports have no conversation titles (the beginning of your first message is used instead)
@@ -286,7 +287,8 @@ ChatGPT・Claude・Gemini のウェブ（ブラウザ）版に対応し、使っ
 **ASA / AI Export Converter** は、ChatGPT・Claude・Gemini が公式に提供している「エクスポート」ファイルを読み込み、選んだ会話を ASA を使ってまとめて保存する無料のアドオンです。拡張機能での保存は「今開いている会話」が対象ですが、こちらは過去の会話をまとめて取り込むためのものです。
 
 - 無料。1 回ダウンロードすれば 3 版（ChatGPT ／ Claude ／ Gemini）すべてに使えます
-- 取り込む AI 用の**有料版の ASA** が必要です。無料版ではご利用いただけません
+- 取り込む AI 用の**有料版の ASA（バージョン 1.0.5.15 以降）**が必要です。無料版ではご利用いただけません
+- ASA が 1.0.5.14 以前だと `not_purchased` と表示されて使えません。購入したストアから新しい ZIP をダウンロードして、ASA を更新してからお使いください（追加料金はかかりません）
 - 保存先・出力形式・タグ・ファイル名の作り方は、本体の設定がそのまま使われます
 - 保存済みの会話には「取込済み」と表示され、保存前に必要な容量のおおよその見積りが出ます
 - エクスポートは完全でないことがあります。特に ChatGPT は AI が生成した画像が含まれず、Gemini は会話のタイトルが含まれません（最初に送ったメッセージの冒頭で代用します）
