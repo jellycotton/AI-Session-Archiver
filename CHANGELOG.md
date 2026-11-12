@@ -14,6 +14,38 @@ AI Session Archiver（ASA）の更新履歴です。ASA は **Windows アプリ�
 
 3 つの版（ChatGPT 版 / Claude 版 / Gemini 版）で共通の内容です。
 
+### v1.0.5.15（2026-11-12）
+
+拡張機能 1.0.5.7 と合わせてお使いください（拡張機能は Chrome ウェブストアから自動で更新されます）。v1.0.5.14 は配布していないため、その内容もここに含めています。
+
+**新しくできるようになったこと**
+
+- 過去の会話をまとめて取り込む無料アドオン「ASA / AI Export Converter」を公開しました。各 AI の公式エクスポートを読み込み、選んだ会話を保存します（有料版の ASA でお使いいただけます）
+- ChatGPT の表やグラフ、ボタンなどを組み合わせた回答（カード形式）を、画面の見た目に近い形で HTML / PDF に残すようにしました
+- 数式を、画面と同じようにきれいに描くようにしました（HTML / PDF）
+- PDF を HTML と同じ見た目で作るようにしました。Windows に標準で入っている Microsoft Edge を使います
+- 検索で出てくる画像を、各サービスの画面と同じ並べ方で保存するようにしました。複数の画像は、正方形のタイルではなく、行の幅をそろえて並べます
+- 題名の無い一時チャットに、最初に送ったメッセージから名前を付けるようにしました
+- 長い会話や画像の多い会話も、分けて受け取ることで確実に保存できるようにしました
+
+**直した不具合**
+
+- ChatGPT の新しい画面で、保存やキャプチャモードが動かなくなっていたのに対応しました
+- ChatGPT で、画像が 1 回の保存で 20 枚までしか残らなかったのを直しました
+- ChatGPT で、Python で描いたグラフの画像が保存されないことがあったのを直しました
+- ChatGPT で、ログインした状態で開いた共有ページを、全部の発言と画像付きで保存できるようにしました
+- ChatGPT で、検索と画像生成を一緒に使った回答の画像が 3 回保存されていたのを直しました
+- ChatGPT の一時チャットで、作り直す前の古い回答も残っていたのを直しました
+- Claude の新しい図やグラフが、保存物から消えていたのを直しました
+- Gemini の新しいチャットで、キャプチャモードが始まらなかったのを直しました
+- Gemini で、商品の画像が別の商品に付く・「次に聞けること」の候補や「2 / 2」の表示が本文に混ざる不具合を直しました
+- 画面から読み取って保存する時に、太字・番号付きの箇条書き・見出しが崩れていたのを直しました
+- 種類の表示が間違っている画像や、珍しい形式の画像が「[画像]」になっていたのを、表示できる画像なら保存するようにしました
+- オートリカバリーの記録に、アップロードした画像や生成画像も入れるようにしました
+- 自分がアップロードした画像を、決まった大きさの枠に収め、PDF では右に寄せて表示するようにしました
+- PDF で、ギリシャ文字などが不自然な幅で印刷されていたのを直しました
+- 同梱の説明書に、作者の連絡先（メールアドレス）と製品ページ、「無料版と有料版」の節を加えました。無料版の zip には、テキスト形式の説明書（`readme.txt`）も同梱しています
+
 ### v1.0.5.13（2026-08-16）
 
 - 更新のお知らせに「GitHub」の入手先を追加しました。これまではストア（BOOTH / Lemon Squeezy）の購入履歴しか出ず、GitHub から入れた方の行き先がありませんでした
@@ -55,6 +87,43 @@ AI Session Archiver（ASA）の更新履歴です。ASA は **Windows アプリ�
 ## Chrome 拡張機能
 
 「ASA Bridge for ChatGPT / Claude / Gemini」の履歴です。バージョンは Chrome の「拡張機能」ページで確認できます。
+
+### 1.0.5.7（2026-11-12）
+
+本体 v1.0.5.15 と同時の更新です。保存の改善の多くは、上の本体 v1.0.5.15 の節にまとめています。
+
+**3 版共通**
+
+- 長い会話や画像の多い会話を、分けて本体へ送るようにしました
+- 数式を、本体がきれいに描ける形で送るようにしました
+- 古い本体と組み合わせた時に、金額やファイルの場所の表記に余分な「\」が付かないようにしました
+
+**Claude 版**
+
+- `claude.ai/code` の画面で、ASA のボタンが押せなかったのを直しました
+- 横の列やパネルがボタンに重なる時は、ボタンを入力欄の反対側へ移すようにしました。ボタンの高さも入力欄の真ん中にそろえました
+
+**Gemini 版**
+
+- 一時チャットなど題名の無い会話で、画面横の一覧にある別の項目を題名にしていたのを直しました
+
+### 1.0.5.6（2026-10）
+
+**3 版共通**
+
+- 本体（ASA）が入っていない PC で拡張機能だけを入れた時に、本体の入手先を案内するようにしました。これまでは保存ボタンを押しても何も起きませんでした
+- ツールバーのアイコンを押した画面に、本体の入手先（BOOTH / Lemon Squeezy / GitHub 無料版）を載せました
+- 本体の起動を待つ時間を延ばし、起動が遅いだけの時に「接続できませんでした」と出にくくしました
+
+### 1.0.5.5（2026-08）
+
+**ChatGPT 版**
+
+- 同じ会話で自分がアップロードした画像が複数ある時、2 枚目以降が保存物から消えることがあったのを直しました
+
+**Claude 版**
+
+- Claude が出す図が、PDF で絵にならなかったのを直しました
 
 ### 1.0.5.4（2026-08-14）
 
@@ -124,6 +193,38 @@ Release history for AI Session Archiver (ASA). ASA has two parts — the **Windo
 
 The same for all three editions (ChatGPT / Claude / Gemini).
 
+### v1.0.5.15 (2026-11-12)
+
+Use together with extension 1.0.5.7 (the extension updates itself from the Chrome Web Store). v1.0.5.14 was never released, so its changes are included here.
+
+**New**
+
+- Released the free add-on "ASA / AI Export Converter", which bulk-imports past conversations. It reads each AI service's official export and saves the conversations you pick (works with the paid edition of ASA)
+- ChatGPT answers that combine tables, charts, buttons and so on (card-style answers) are now kept in HTML / PDF close to how they look on screen
+- Math is now drawn neatly, as on screen (HTML / PDF)
+- PDFs are now made with the same look as the HTML, using Microsoft Edge (preinstalled on Windows)
+- Images from web searches are now laid out the way each service shows them. Several images are lined up in rows of even width instead of square tiles
+- Untitled temporary chats are now named from the first message you sent
+- Long conversations and conversations with many images are now received in parts, so they save reliably
+
+**Fixed**
+
+- Saving and capture mode stopped working on ChatGPT's new screen; this is now supported
+- ChatGPT: only the first 20 images were kept in one save
+- ChatGPT: chart images drawn with Python were sometimes not saved
+- ChatGPT: share pages opened while logged in are now saved in full, with every message and image
+- ChatGPT: in answers that used search and image generation together, the image was saved three times
+- ChatGPT temporary chats: the old answer was kept alongside the regenerated one
+- Claude: new diagrams and charts were missing from saved files
+- Gemini: capture mode did not start in a new chat
+- Gemini: product images were attached to the wrong product, and "what to ask next" suggestions or the "2 / 2" label were mixed into the text
+- When saving by reading the screen, bold text, numbered lists and headings were broken
+- Images with a wrong type label or in less common formats became "[画像]"; any image the browser can display is now saved
+- The auto-recovery record now includes uploaded and generated images
+- Images you uploaded are now fitted to a fixed frame, and right-aligned in PDF
+- PDF: Greek letters and similar characters were printed at an odd width
+- The bundled manual now includes the author's contact address (email), the product page, and a "Free and Paid Editions" section. The Free Edition zip also ships a plain-text manual (`readme.txt`)
+
 ### v1.0.5.13 (2026-08-16)
 
 - The update notice now offers GitHub alongside the stores. It previously listed only BOOTH and Lemon Squeezy purchase histories, which left anyone who installed from GitHub without a destination
@@ -165,6 +266,43 @@ The same for all three editions (ChatGPT / Claude / Gemini).
 ## Chrome Extension
 
 For "ASA Bridge for ChatGPT / Claude / Gemini". You can check the installed version on Chrome's Extensions page.
+
+### 1.0.5.7 (2026-11-12)
+
+Released together with app v1.0.5.15. Most of the saving improvements are listed under app v1.0.5.15 above.
+
+**All three editions**
+
+- Long conversations and conversations with many images are now sent to the app in parts
+- Math is now sent in a form the app can draw neatly
+- With an older app, amounts and file paths no longer get an extra "\"
+
+**Claude edition**
+
+- The ASA button could not be clicked on `claude.ai/code`
+- When a side column or panel covers the button, it now moves to the other side of the input box. The button is also vertically centered on the input box
+
+**Gemini edition**
+
+- In untitled conversations such as temporary chats, another item from the side list was taken as the title
+
+### 1.0.5.6 (2026-10)
+
+**All three editions**
+
+- If only the extension is installed on a PC without the ASA app, it now tells you where to get the app. Previously, pressing the save button did nothing
+- The screen that opens from the toolbar icon now lists where to get the app (BOOTH / Lemon Squeezy / GitHub Free Edition)
+- The extension now waits longer for the app to start, so a slow start is less likely to show "could not connect"
+
+### 1.0.5.5 (2026-08)
+
+**ChatGPT edition**
+
+- When you uploaded several images in one conversation, the second and later ones could be missing from the saved file
+
+**Claude edition**
+
+- Diagrams from Claude were not drawn as pictures in PDF
 
 ### 1.0.5.4 (2026-08-14)
 

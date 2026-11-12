@@ -99,6 +99,23 @@ Page size, font, margins, and more can be configured. Custom fonts can be specif
 **Update notice**
 Enable "Notify me at startup if a new version is available" in settings and ASA will show a notice with links to BOOTH/Lemon Squeezy when a newer version exists. Disabled by default. Checks happen at most once every 24 hours. Checking "Don't notify me about this version again" before closing the notice keeps it from reappearing until the next version is released (otherwise it may show again for the same version after 24 hours). This check only contacts GitHub to read the latest version number — it never sends your conversations or any other data.
 
+## Export Converter Add-on
+
+**ASA / AI Export Converter** is a free add-on that reads the official export files from ChatGPT, Claude and Gemini, and saves the conversations you pick in bulk through ASA. The browser extension saves the conversation you have open; this add-on brings in your past conversations all at once.
+
+- Free. One download works with all three editions (ChatGPT / Claude / Gemini)
+- Requires the **paid edition** of ASA for that AI. It does not work with the Free Edition
+- Save folder, output formats, tags and file naming follow your ASA settings
+- Conversations you already saved are marked "imported", and a rough size estimate is shown before saving
+- Exports are not always complete. In particular, ChatGPT exports do not include AI-generated images, and Gemini exports have no conversation titles (the beginning of your first message is used instead)
+
+Get it from:
+
+- **BOOTH:** https://jellycotton.booth.pm/items/9138403
+- **Lemon Squeezy:** https://dialoguevolts.lemonsqueezy.com/checkout/buy/e3aad0f3-5894-4a68-b3be-9931e9a9e02b
+
+A user guide (Japanese and English) is included in the ZIP.
+
 ## Free Edition
 
 AI Session Archiver is also available as a **Free Edition** you can use forever at no cost — no time or usage limits, just a smaller feature set. It's a good way to check whether ASA fits your workflow.
@@ -118,6 +135,7 @@ The Free Edition can be downloaded directly from [GitHub Releases](https://githu
 - Purpose-based subfolder routing
 - Detailed output settings (e.g. PDF configuration)
 - Tagging on the in-body title/heading, and a higher tag limit (up to 50)
+- Bulk import of past conversations ([Export Converter Add-on](#export-converter-add-on), free)
 
 The Free Edition and the paid edition share the same browser extension and setup — switching to the paid edition later is just a reinstall (running both at once on the same PC isn't supported).
 
@@ -263,6 +281,23 @@ ChatGPT・Claude・Gemini のウェブ（ブラウザ）版に対応し、使っ
 **更新通知**
 設定の「起動時に新しいバージョンがあれば通知する」を有効にすると、新しいバージョンが公開されている場合に BOOTH／Lemon Squeezy へのリンク付きで通知します。既定はオフです。確認は最大24時間に1回まで。通知内の「このバージョンについては次回から通知しない」にチェックを入れてから閉じると、次の新バージョンが出るまで再表示されません（チェックしない場合は24時間後に同じバージョンでも再度表示されます）。この確認では GitHub に接続して最新バージョン番号を取得するのみで、会話内容などのデータは一切送信しません。
 
+## 過去の会話の一括取り込み（アドオン）
+
+**ASA / AI Export Converter** は、ChatGPT・Claude・Gemini が公式に提供している「エクスポート」ファイルを読み込み、選んだ会話を ASA を使ってまとめて保存する無料のアドオンです。拡張機能での保存は「今開いている会話」が対象ですが、こちらは過去の会話をまとめて取り込むためのものです。
+
+- 無料。1 回ダウンロードすれば 3 版（ChatGPT ／ Claude ／ Gemini）すべてに使えます
+- 取り込む AI 用の**有料版の ASA** が必要です。無料版ではご利用いただけません
+- 保存先・出力形式・タグ・ファイル名の作り方は、本体の設定がそのまま使われます
+- 保存済みの会話には「取込済み」と表示され、保存前に必要な容量のおおよその見積りが出ます
+- エクスポートは完全でないことがあります。特に ChatGPT は AI が生成した画像が含まれず、Gemini は会話のタイトルが含まれません（最初に送ったメッセージの冒頭で代用します）
+
+入手先:
+
+- **BOOTH:** https://jellycotton.booth.pm/items/9138403
+- **Lemon Squeezy:** https://dialoguevolts.lemonsqueezy.com/checkout/buy/e3aad0f3-5894-4a68-b3be-9931e9a9e02b
+
+説明書（日本語・英語）は ZIP に同梱しています。
+
 ## 無料版について
 
 AI Session Archiver には、無料版もあります。HTML保存に機能を絞ったシンプル版で、日数や回数に制限はありません。ASA の使い勝手を確認したい方に向いています。
@@ -282,6 +317,7 @@ AI Session Archiver には、無料版もあります。HTML保存に機能を�
 - 用途別サブフォルダ振り分け
 - PDF詳細設定などの出力詳細設定
 - タグの本文タイトル・本文冒頭への付与、タグ登録数の拡張（最大50個）
+- 過去の会話の一括取り込み（[無料アドオン](#過去の会話の一括取り込みアドオン)）
 
 無料版・有料版は同じ拡張機能を使うため、後から有料版に切り替える場合は入れ替えだけで済みます（無料版と有料版の同時利用はできません）。
 

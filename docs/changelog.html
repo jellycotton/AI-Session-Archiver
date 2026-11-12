@@ -82,6 +82,36 @@
     <hr>
     <h2>Windows App</h2>
     <p>The same for all three editions (ChatGPT / Claude / Gemini).</p>
+    <h3>v1.0.5.15 (2026-11-12)</h3>
+    <p>Use together with extension 1.0.5.7 (the extension updates itself from the Chrome Web Store). v1.0.5.14 was never released, so its changes are included here.</p>
+    <p><strong>New</strong></p>
+    <ul>
+    <li>Released the free add-on "ASA / AI Export Converter", which bulk-imports past conversations. It reads each AI service's official export and saves the conversations you pick (works with the paid edition of ASA)</li>
+    <li>ChatGPT answers that combine tables, charts, buttons and so on (card-style answers) are now kept in HTML / PDF close to how they look on screen</li>
+    <li>Math is now drawn neatly, as on screen (HTML / PDF)</li>
+    <li>PDFs are now made with the same look as the HTML, using Microsoft Edge (preinstalled on Windows)</li>
+    <li>Images from web searches are now laid out the way each service shows them. Several images are lined up in rows of even width instead of square tiles</li>
+    <li>Untitled temporary chats are now named from the first message you sent</li>
+    <li>Long conversations and conversations with many images are now received in parts, so they save reliably</li>
+    </ul>
+    <p><strong>Fixed</strong></p>
+    <ul>
+    <li>Saving and capture mode stopped working on ChatGPT's new screen; this is now supported</li>
+    <li>ChatGPT: only the first 20 images were kept in one save</li>
+    <li>ChatGPT: chart images drawn with Python were sometimes not saved</li>
+    <li>ChatGPT: share pages opened while logged in are now saved in full, with every message and image</li>
+    <li>ChatGPT: in answers that used search and image generation together, the image was saved three times</li>
+    <li>ChatGPT temporary chats: the old answer was kept alongside the regenerated one</li>
+    <li>Claude: new diagrams and charts were missing from saved files</li>
+    <li>Gemini: capture mode did not start in a new chat</li>
+    <li>Gemini: product images were attached to the wrong product, and "what to ask next" suggestions or the "2 / 2" label were mixed into the text</li>
+    <li>When saving by reading the screen, bold text, numbered lists and headings were broken</li>
+    <li>Images with a wrong type label or in less common formats became "[画像]"; any image the browser can display is now saved</li>
+    <li>The auto-recovery record now includes uploaded and generated images</li>
+    <li>Images you uploaded are now fitted to a fixed frame, and right-aligned in PDF</li>
+    <li>PDF: Greek letters and similar characters were printed at an odd width</li>
+    <li>The bundled manual now includes the author's contact address (email), the product page, and a "Free and Paid Editions" section. The Free Edition zip also ships a plain-text manual (<code>readme.txt</code>)</li>
+    </ul>
     <h3>v1.0.5.13 (2026-08-16)</h3>
     <ul>
     <li>The update notice now offers GitHub alongside the stores. It previously listed only BOOTH and Lemon Squeezy purchase histories, which left anyone who installed from GitHub without a destination<ul>
@@ -124,6 +154,39 @@
     <hr>
     <h2>Chrome Extension</h2>
     <p>For "ASA Bridge for ChatGPT / Claude / Gemini". You can check the installed version on Chrome's Extensions page.</p>
+    <h3>1.0.5.7 (2026-11-12)</h3>
+    <p>Released together with app v1.0.5.15. Most of the saving improvements are listed under app v1.0.5.15 above.</p>
+    <p><strong>All three editions</strong></p>
+    <ul>
+    <li>Long conversations and conversations with many images are now sent to the app in parts</li>
+    <li>Math is now sent in a form the app can draw neatly</li>
+    <li>With an older app, amounts and file paths no longer get an extra "\"</li>
+    </ul>
+    <p><strong>Claude edition</strong></p>
+    <ul>
+    <li>The ASA button could not be clicked on <code>claude.ai/code</code></li>
+    <li>When a side column or panel covers the button, it now moves to the other side of the input box. The button is also vertically centered on the input box</li>
+    </ul>
+    <p><strong>Gemini edition</strong></p>
+    <ul>
+    <li>In untitled conversations such as temporary chats, another item from the side list was taken as the title</li>
+    </ul>
+    <h3>1.0.5.6 (2026-10)</h3>
+    <p><strong>All three editions</strong></p>
+    <ul>
+    <li>If only the extension is installed on a PC without the ASA app, it now tells you where to get the app. Previously, pressing the save button did nothing</li>
+    <li>The screen that opens from the toolbar icon now lists where to get the app (BOOTH / Lemon Squeezy / GitHub Free Edition)</li>
+    <li>The extension now waits longer for the app to start, so a slow start is less likely to show "could not connect"</li>
+    </ul>
+    <h3>1.0.5.5 (2026-08)</h3>
+    <p><strong>ChatGPT edition</strong></p>
+    <ul>
+    <li>When you uploaded several images in one conversation, the second and later ones could be missing from the saved file</li>
+    </ul>
+    <p><strong>Claude edition</strong></p>
+    <ul>
+    <li>Diagrams from Claude were not drawn as pictures in PDF</li>
+    </ul>
     <h3>1.0.5.4 (2026-08-14)</h3>
     <p><strong>All three editions</strong></p>
     <ul>
