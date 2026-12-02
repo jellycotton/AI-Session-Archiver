@@ -41,7 +41,6 @@ It works with the web (browser) versions of ChatGPT, Claude, and Gemini, so you 
 ASA is available from the following stores:
 
 - **BOOTH:** https://jellycotton.booth.pm/items/8436423
-- **Lemon Squeezy:** https://dialoguevolts.lemonsqueezy.com/checkout/buy/8929260b-12e8-4ac4-8e9c-e878e6b6049a
 
 This repository hosts **product information and the Free Edition download**. The paid edition is not distributed here — please get it from the stores above.
 
@@ -97,7 +96,7 @@ Beyond a shared destination, you can set an individual destination per format (H
 Page size, font, margins, and more can be configured. Custom fonts can be specified.
 
 **Update notice**
-Enable "Notify me at startup if a new version is available" in settings and ASA will show a notice with links to BOOTH/Lemon Squeezy when a newer version exists. Disabled by default. Checks happen at most once every 24 hours. Checking "Don't notify me about this version again" before closing the notice keeps it from reappearing until the next version is released (otherwise it may show again for the same version after 24 hours). This check only contacts GitHub to read the latest version number — it never sends your conversations or any other data.
+Enable "Notify me at startup if a new version is available" in settings and ASA will show a notice with links to BOOTH/GitHub when a newer version exists. Disabled by default. Checks happen at most once every 24 hours. Checking "Don't notify me about this version again" before closing the notice keeps it from reappearing until the next version is released (otherwise it may show again for the same version after 24 hours). This check only contacts GitHub to read the latest version number — it never sends your conversations or any other data.
 
 ## Export Converter Add-on
 
@@ -113,7 +112,6 @@ Enable "Notify me at startup if a new version is available" in settings and ASA 
 Get it from:
 
 - **BOOTH:** https://jellycotton.booth.pm/items/9138403
-- **Lemon Squeezy:** https://dialoguevolts.lemonsqueezy.com/checkout/buy/e3aad0f3-5894-4a68-b3be-9931e9a9e02b
 
 A user guide (Japanese and English) is included in the ZIP.
 
@@ -121,7 +119,7 @@ A user guide (Japanese and English) is included in the ZIP.
 
 AI Session Archiver is also available as a **Free Edition** you can use forever at no cost — no time or usage limits, just a smaller feature set. It's a good way to check whether ASA fits your workflow.
 
-The Free Edition can be downloaded directly from [GitHub Releases](https://github.com/jellycotton/AI-Session-Archiver/releases/latest) — no account needed. It is also available from the same store pages ([BOOTH](https://jellycotton.booth.pm/items/8436423) / [Lemon Squeezy](https://dialoguevolts.lemonsqueezy.com/checkout/buy/8929260b-12e8-4ac4-8e9c-e878e6b6049a)) — just select the Free Edition option there.
+The Free Edition can be downloaded directly from [GitHub Releases](https://github.com/jellycotton/AI-Session-Archiver/releases/latest) — no account needed. It is also available from the same store page ([BOOTH](https://jellycotton.booth.pm/items/8436423)) — just select the Free Edition option there.
 
 **Included in the Free Edition**
 - One-click save widget (including capture mode)
@@ -148,7 +146,7 @@ The Free Edition and the paid edition share the same browser extension and setup
 
 ## Getting Started
 
-1. Get the edition you need from [BOOTH](https://jellycotton.booth.pm/items/8436423) or [Lemon Squeezy](https://dialoguevolts.lemonsqueezy.com/checkout/buy/8929260b-12e8-4ac4-8e9c-e878e6b6049a) (Free Edition: from [GitHub Releases](https://github.com/jellycotton/AI-Session-Archiver/releases/latest))
+1. Get the edition you need from [BOOTH](https://jellycotton.booth.pm/items/8436423) (Free Edition: from [GitHub Releases](https://github.com/jellycotton/AI-Session-Archiver/releases/latest))
 2. Extract the downloaded ZIP to any location
 3. Run the setup file inside the folder
 4. Follow the guide to add the extension from the Chrome Web Store
@@ -224,7 +222,6 @@ ChatGPT・Claude・Gemini のウェブ（ブラウザ）版に対応し、使っ
 以下のストアから入手できます。
 
 - **BOOTH:** https://jellycotton.booth.pm/items/8436423
-- **Lemon Squeezy:** https://dialoguevolts.lemonsqueezy.com/checkout/buy/8929260b-12e8-4ac4-8e9c-e878e6b6049a
 
 このリポジトリでは**製品紹介と無料版の配布**を行っています。有料版はここでは配布していません。上記ストアから入手してください。
 
@@ -280,7 +277,7 @@ ChatGPT・Claude・Gemini のウェブ（ブラウザ）版に対応し、使っ
 ページサイズ・フォント・余白などを設定できます。カスタムフォントの指定も可能。
 
 **更新通知**
-設定の「起動時に新しいバージョンがあれば通知する」を有効にすると、新しいバージョンが公開されている場合に BOOTH／Lemon Squeezy へのリンク付きで通知します。既定はオフです。確認は最大24時間に1回まで。通知内の「このバージョンについては次回から通知しない」にチェックを入れてから閉じると、次の新バージョンが出るまで再表示されません（チェックしない場合は24時間後に同じバージョンでも再度表示されます）。この確認では GitHub に接続して最新バージョン番号を取得するのみで、会話内容などのデータは一切送信しません。
+設定の「起動時に新しいバージョンがあれば通知する」を有効にすると、新しいバージョンが公開されている場合に BOOTH／GitHub へのリンク付きで通知します。既定はオフです。確認は最大24時間に1回まで。通知内の「このバージョンについては次回から通知しない」にチェックを入れてから閉じると、次の新バージョンが出るまで再表示されません（チェックしない場合は24時間後に同じバージョンでも再度表示されます）。この確認では GitHub に接続して最新バージョン番号を取得するのみで、会話内容などのデータは一切送信しません。
 
 ## 過去の会話の一括取り込み（アドオン）
 
@@ -296,7 +293,6 @@ ChatGPT・Claude・Gemini のウェブ（ブラウザ）版に対応し、使っ
 入手先:
 
 - **BOOTH:** https://jellycotton.booth.pm/items/9138403
-- **Lemon Squeezy:** https://dialoguevolts.lemonsqueezy.com/checkout/buy/e3aad0f3-5894-4a68-b3be-9931e9a9e02b
 
 説明書（日本語・英語）は ZIP に同梱しています。
 
@@ -304,7 +300,7 @@ ChatGPT・Claude・Gemini のウェブ（ブラウザ）版に対応し、使っ
 
 AI Session Archiver には、無料版もあります。HTML保存に機能を絞ったシンプル版で、日数や回数に制限はありません。ASA の使い勝手を確認したい方に向いています。
 
-無料版は [GitHub の配布ページ](https://github.com/jellycotton/AI-Session-Archiver/releases/latest)からそのままダウンロードできます（アカウント登録は不要です）。有料版と同じストアページ（[BOOTH](https://jellycotton.booth.pm/items/8436423)／[Lemon Squeezy](https://dialoguevolts.lemonsqueezy.com/checkout/buy/8929260b-12e8-4ac4-8e9c-e878e6b6049a)）からも入手できます。その場合はページ内で無料版を選んでください。
+無料版は [GitHub の配布ページ](https://github.com/jellycotton/AI-Session-Archiver/releases/latest)からそのままダウンロードできます（アカウント登録は不要です）。有料版と同じストアページ（[BOOTH](https://jellycotton.booth.pm/items/8436423)）からも入手できます。その場合はページ内で無料版を選んでください。
 
 **無料版でできること**
 - ワンクリック保存ウィジェット（キャプチャモードを含む）
@@ -331,7 +327,7 @@ AI Session Archiver には、無料版もあります。HTML保存に機能を�
 
 ## はじめかた
 
-1. [BOOTH](https://jellycotton.booth.pm/items/8436423) または [Lemon Squeezy](https://dialoguevolts.lemonsqueezy.com/checkout/buy/8929260b-12e8-4ac4-8e9c-e878e6b6049a) から必要な版を入手（無料版は [GitHub の配布ページ](https://github.com/jellycotton/AI-Session-Archiver/releases/latest)から）
+1. [BOOTH](https://jellycotton.booth.pm/items/8436423) から必要な版を入手（無料版は [GitHub の配布ページ](https://github.com/jellycotton/AI-Session-Archiver/releases/latest)から）
 2. ダウンロードしたZIPを任意の場所に展開
 3. フォルダ内のセットアップファイルを実行
 4. ガイドに従って Chrome ウェブストアから拡張機能を追加

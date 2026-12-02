@@ -5,7 +5,7 @@
 
 AI Session Archiver（ASA）の更新履歴です。ASA は **Windows アプリ本体**と **Chrome 拡張機能**の 2 つで動くため、それぞれ分けて記載しています。バージョン番号も別々に進みます。
 
-- **本体**：ストア（BOOTH / Lemon Squeezy）または GitHub の配布ページから入れ替えて更新します。
+- **本体**：ストア（BOOTH）または GitHub の配布ページから入れ替えて更新します。
 - **拡張機能**：Chrome ウェブストアから自動で更新されます。手動の操作は不要です。
 
 ---
@@ -184,7 +184,7 @@ AI Session Archiver（ASA）の更新履歴です。ASA は **Windows アプリ�
 
 Release history for AI Session Archiver (ASA). ASA has two parts — the **Windows app** and the **Chrome extension** — so they are listed separately. Their version numbers advance independently.
 
-- **App:** updated by replacing your install with a newer download from the stores (BOOTH / Lemon Squeezy) or from GitHub Releases.
+- **App:** updated by replacing your install with a newer download from the store (BOOTH) or from GitHub Releases.
 - **Extension:** updated automatically by the Chrome Web Store. Nothing to do on your side.
 
 ---
