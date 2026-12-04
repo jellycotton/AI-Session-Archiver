@@ -12,7 +12,13 @@ AI Session Archiver（ASA）の更新履歴です。ASA は **Windows アプリ�
 
 ## 本体アプリ（Windows）
 
-3 つの版（ChatGPT 版 / Claude 版 / Gemini 版）で共通の内容です。
+特に書いていない限り、3 つの版（ChatGPT 版 / Claude 版 / Gemini 版）で共通の内容です。
+
+### v1.0.5.16（2026-12-04）— ChatGPT 版のみ
+
+ChatGPT 版だけの更新です。Claude 版・Gemini 版は v1.0.5.15 が最新のままです。
+
+- 表やグラフ、ボタンなどを組み合わせた回答（カード形式）を含む会話で、保存が途中で止まって終わらなくなっていたのを直しました。2026 年 11 月下旬の Microsoft Edge の更新から起きていました
 
 ### v1.0.5.15（2026-11-12）
 
@@ -191,7 +197,13 @@ Release history for AI Session Archiver (ASA). ASA has two parts — the **Windo
 
 ## Windows App
 
-The same for all three editions (ChatGPT / Claude / Gemini).
+Unless noted otherwise, the same for all three editions (ChatGPT / Claude / Gemini).
+
+### v1.0.5.16 (2026-12-04) — ChatGPT edition only
+
+This update is for the ChatGPT edition only. v1.0.5.15 is still the latest for the Claude and Gemini editions.
+
+- Fixed saving that stopped partway and never finished for conversations with answers that combine tables, charts, buttons and so on (card-style answers). This started with the Microsoft Edge update in late November 2026
 
 ### v1.0.5.15 (2026-11-12)
 
