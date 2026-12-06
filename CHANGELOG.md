@@ -97,6 +97,11 @@ ChatGPT 版だけの更新です。Claude 版・Gemini 版は v1.0.5.15 が最�
 
 「ASA Bridge for ChatGPT / Claude / Gemini」の履歴です。バージョンは Chrome の「拡張機能」ページで確認できます。
 
+### 1.0.5.8（2026-12-04）— Claude 版のみ
+
+- Claude の画面で、ASA のボタンが出なくなっていたのを直しました。Claude の画面の作りが変わったためです
+- 本体の入手先の案内から Lemon Squeezy を外しました（BOOTH と GitHub の無料版の 2 つになります）
+
 ### 1.0.5.7（2026-11-12）
 
 本体 v1.0.5.15 と同時の更新です。保存の改善の多くは、上の本体 v1.0.5.15 の節にまとめています。
@@ -284,6 +289,11 @@ Use together with extension 1.0.5.7 (the extension updates itself from the Chrom
 ## Chrome Extension
 
 For "ASA Bridge for ChatGPT / Claude / Gemini". You can check the installed version on Chrome's Extensions page.
+
+### 1.0.5.8 (2026-12-04) — Claude edition only
+
+- Fixed the ASA button no longer appearing on Claude after a change to Claude's page
+- Removed Lemon Squeezy from where to get the app (BOOTH and the free GitHub edition remain)
 
 ### 1.0.5.7 (2026-11-12)
 
