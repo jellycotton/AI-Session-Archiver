@@ -19,6 +19,9 @@ AI Session Archiver（ASA）の更新履歴です。ASA は **Windows アプリ�
 ChatGPT 版だけの更新です。Claude 版・Gemini 版は v1.0.5.15 が最新のままです。
 
 - 表やグラフ、ボタンなどを組み合わせた回答（カード形式）を含む会話で、保存が途中で止まって終わらなくなっていたのを直しました。2026 年 11 月下旬の Microsoft Edge の更新から起きていました
+- ASA で描けない部品（ChatGPT の動かして見る図など）を、黙って消したり意味の無い文字で残したりせず、「保存できませんでした」という印とサイトの説明文をその場所に残すようにしました（HTML / PDF / Markdown / テキスト）
+- アドオンの取り込み画面に別の AI のエクスポートを入れた時、その AI の ASA が古い版（v1.0.5.14 以前）なら、エラーを出さずに更新をお願いする案内を出すようにしました
+- 配布 zip に拡張機能を入れるのをやめました。拡張機能は Chrome ウェブストアから入れてください（zip 内の拡張機能を手動で読み込んでも、本体とつながりませんでした）
 
 ### v1.0.5.15（2026-11-12）
 
@@ -204,6 +207,9 @@ Unless noted otherwise, the same for all three editions (ChatGPT / Claude / Gemi
 This update is for the ChatGPT edition only. v1.0.5.15 is still the latest for the Claude and Gemini editions.
 
 - Fixed saving that stopped partway and never finished for conversations with answers that combine tables, charts, buttons and so on (card-style answers). This started with the Microsoft Edge update in late November 2026
+- Parts ASA cannot draw (such as ChatGPT's interactive diagrams) are no longer dropped or saved as meaningless text. A "could not be saved" notice and the site's own description are kept in their place (HTML / PDF / Markdown / text)
+- When you drop another AI's export on the add-on's import page and that AI's ASA is too old (v1.0.5.14 or earlier), you now get a request to update it instead of an error
+- The download zip no longer includes the extension. Install it from the Chrome Web Store (loading the bundled copy by hand could not connect to the app)
 
 ### v1.0.5.15 (2026-11-12)
 
