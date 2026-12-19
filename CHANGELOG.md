@@ -14,6 +14,25 @@ AI Session Archiver（ASA）の更新履歴です。ASA は **Windows アプリ�
 
 特に書いていない限り、3 つの版（ChatGPT 版 / Claude 版 / Gemini 版）で共通の内容です。
 
+### ChatGPT 版 v1.0.5.17 / Claude 版・Gemini 版 v1.0.5.16（2026-12-20）
+
+拡張機能の今回の更新（ChatGPT 版・Gemini 版 1.0.5.8、Claude 版 1.0.5.9）と合わせてお使いください（拡張機能は Chrome ウェブストアから自動で更新されます）。
+
+**3 版共通**
+
+- 画面から読み取って保存する時（一時チャットやキャプチャモードなど）、Markdown でコードが ``` で囲まれず、本文と見分けられなかったのを直しました
+- アドオンの取り込みのために自動で起動した ASA が、そのあと普段の保存に使っていても、しばらくすると終了してしまうのを直しました
+
+**ChatGPT 版・Claude 版**
+
+- プロジェクト名に「/」や「:」などの記号があっても、プロジェクト名のフォルダが余計に何階層も作られないようにしました
+
+**Claude 版・Gemini 版**（ChatGPT 版は v1.0.5.16 で対応済みの内容です）
+
+- アドオンの取り込み画面に別の AI のエクスポートを入れた時、その AI の ASA が古い版（v1.0.5.14 以前）なら、エラーを出さずに更新をお願いする案内を出すようにしました
+- 更新のお知らせに出る入手先から Lemon Squeezy を外しました（BOOTH と GitHub の 2 つになります）
+- 配布 zip に拡張機能を入れるのをやめました。拡張機能は Chrome ウェブストアから入れてください（zip 内の拡張機能を手動で読み込んでも、本体とつながりませんでした）
+
 ### v1.0.5.16（2026-12-04）— ChatGPT 版のみ
 
 ChatGPT 版だけの更新です。Claude 版・Gemini 版は v1.0.5.15 が最新のままです。
@@ -96,6 +115,30 @@ ChatGPT 版だけの更新です。Claude 版・Gemini 版は v1.0.5.15 が最�
 ## Chrome 拡張機能
 
 「ASA Bridge for ChatGPT / Claude / Gemini」の履歴です。バージョンは Chrome の「拡張機能」ページで確認できます。
+
+### ChatGPT 版・Gemini 版 1.0.5.8 / Claude 版 1.0.5.9（2026-12-20）
+
+本体の今回の更新（ChatGPT 版 v1.0.5.17、Claude 版・Gemini 版 v1.0.5.16）と同時の更新です。
+
+**3 版共通**
+
+- 保存できない部品（ChatGPT の動かして見る図、Gemini の Canvas など）を黙って消したり URL の文字のまま残したりせず、その場所に「[この部分は保存できませんでした]」を残すようにしました
+
+**ChatGPT 版**
+
+- プロジェクト内の会話を保存すると「会話の転送に失敗しました」になっていたのを直しました
+- プロジェクト内の会話で、自分が送った画像が保存されなかったのを直しました
+- プロジェクト内の会話を保存する時、プロジェクト名も本体へ送るようにしました。設定の題名の「プロジェクト」と「プロジェクト名のサブフォルダを作成して保存」が使えます
+- 本体の入手先の案内から Lemon Squeezy を外しました（BOOTH と GitHub の無料版の 2 つになります）
+
+**Claude 版**
+
+- 画面から読み取って保存する時（シークレットチャットやキャプチャモードなど）、文中の数式が `\(D \geq 0\)` のような記号のまま残っていたのを直しました
+
+**Gemini 版**
+
+- 画面から読み取って保存する時（一時チャットやキャプチャモードなど）、回答の下に自分の質問文が重なって入っていたのを直しました
+- 本体の入手先の案内から Lemon Squeezy を外しました（BOOTH と GitHub の無料版の 2 つになります）
 
 ### 1.0.5.8（2026-12-04）— Claude 版のみ
 
@@ -207,6 +250,25 @@ Release history for AI Session Archiver (ASA). ASA has two parts — the **Windo
 
 Unless noted otherwise, the same for all three editions (ChatGPT / Claude / Gemini).
 
+### ChatGPT edition v1.0.5.17 / Claude and Gemini editions v1.0.5.16 (2026-12-20)
+
+Use together with this round's extension update (ChatGPT and Gemini 1.0.5.8, Claude 1.0.5.9). The extension updates itself from the Chrome Web Store.
+
+**All three editions**
+
+- When saving from what is shown on the page (temporary chats, capture mode and so on), code in Markdown output was not wrapped in ``` and could not be told apart from the text
+- An ASA started automatically for the add-on's import closed itself after a while even when it was also being used for normal saves
+
+**ChatGPT and Claude editions**
+
+- A project name containing "/", ":" or similar characters no longer creates extra folder levels for the project folder
+
+**Claude and Gemini editions** (already in ChatGPT edition v1.0.5.16)
+
+- When you drop another AI's export on the add-on's import page and that AI's ASA is too old (v1.0.5.14 or earlier), you now get a request to update it instead of an error
+- Removed Lemon Squeezy from where to get the update in the update notice (BOOTH and GitHub remain)
+- The download zip no longer includes the extension. Install it from the Chrome Web Store (loading the bundled copy by hand could not connect to the app)
+
 ### v1.0.5.16 (2026-12-04) — ChatGPT edition only
 
 This update is for the ChatGPT edition only. v1.0.5.15 is still the latest for the Claude and Gemini editions.
@@ -289,6 +351,30 @@ Use together with extension 1.0.5.7 (the extension updates itself from the Chrom
 ## Chrome Extension
 
 For "ASA Bridge for ChatGPT / Claude / Gemini". You can check the installed version on Chrome's Extensions page.
+
+### ChatGPT and Gemini 1.0.5.8 / Claude 1.0.5.9 (2026-12-20)
+
+Released together with this round's app update (ChatGPT edition v1.0.5.17, Claude and Gemini editions v1.0.5.16).
+
+**All three editions**
+
+- Parts that cannot be saved (such as ChatGPT's interactive diagrams or Gemini's Canvas) are no longer dropped or left as a bare URL. A "could not be saved" notice is kept in their place
+
+**ChatGPT edition**
+
+- Saving a conversation inside a project failed with "Couldn't transfer the conversation"
+- Images you sent in a conversation inside a project were not saved
+- The project name is now sent to the app when saving a conversation inside a project, so the "Project" title part and "Create project-named subfolder under each format" work
+- Removed Lemon Squeezy from where to get the app (BOOTH and the free GitHub edition remain)
+
+**Claude edition**
+
+- When saving from what is shown on the page (incognito chats, capture mode and so on), inline math stayed as raw text such as `\(D \geq 0\)`
+
+**Gemini edition**
+
+- When saving from what is shown on the page (temporary chats, capture mode and so on), your question was repeated under the answer
+- Removed Lemon Squeezy from where to get the app (BOOTH and the free GitHub edition remain)
 
 ### 1.0.5.8 (2026-12-04) — Claude edition only
 
